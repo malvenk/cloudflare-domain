@@ -1,0 +1,5 @@
+# 手動維護的已知優選域名（取自各項目 README 範例），每行一個
+icook.tw
+icook.hk
+cloudflare.cfgo.cc
+www.csgo.com
