@@ -1,0 +1,8 @@
+# 上游來源，每行一個 URL，# 開頭為註解
+https://bestcf.tools12345.com/domain/all.txt
+https://bestcf.tools12345.com/domain/mini.txt
+https://bestcf.tools12345.com/domain/Domain-Asia.txt
+https://bestcf.tools12345.com/domain/ygkkk/all.txt
+https://bestcf.tools12345.com/domain/qms/all.txt
+https://bestcf.tools12345.com/domain/senflare/all.txt
+https://raw.githubusercontent.com/svip-s/cloudflare_ip/main/domain.txt
