@@ -3,3 +3,33 @@ icook.tw
 icook.hk
 cloudflare.cfgo.cc
 www.csgo.com
+www.temu.com|162.159.141.246|HKG|Temu · cf-nodes
+shop.glico.com|23.227.38.74|LHR|日本格力高 · BestCF亚洲
+cdn.7zz.cn|104.16.151.255|HKG|CF 官方域名 · cmliu
+cmcc.877774.xyz|104.16.149.10|HKG|移动QMS · BestCF
+cf.3666888.xyz|104.16.151.249|HKG|HuTao · BestCF
+cu.877774.xyz|172.64.145.202|HKG|联通QMS · BestCF
+www.transunion.hk|104.18.35.95|HKG|香江环联 · BestCF
+www.speedtest.net|104.17.148.22|HKG|Ookla · BestCF
+polestar.com|172.64.155.161|HKG|极星汽车 · BestCF
+www.victoriassecretbeauty.co.th|172.64.147.113|HKG|泰国维密 · BestCF亚洲
+cf.877774.xyz|104.16.149.9|HKG|QMS · BestCF
+dongbanghong.com|104.18.42.163|HKG|CF 官方域名 · cmliu
+ct.877774.xyz|172.64.229.174|HKG|电信QMS · BestCF
+locknlock.vn|104.18.39.56|HKG|越南乐扣乐扣 · BestCF亚洲
+onetrust.com|172.64.155.119|HKG|OneTrust · BestCF
+hzytjy.cn|104.18.47.145|HKG|CF 官方域名 · cmliu
+www.tpg.com|141.193.213.30|LHR|TPG · BestCF
+bestcf.030101.xyz|104.17.101.139|HKG|MingYu · BestCF
+store.epicgames.com|104.18.2.64|SEA|Epicgames · BestCF
+shopify.com|23.227.38.33|LHR|Shopify · svip-s
+nexusmods.com|104.18.42.54|HKG|NexusMods · BestCF
+staticdelivery.nexusmods.com|172.64.145.202|HKG|NexusMods · svip-s
+singapore.com|172.67.75.194|SEA|新加坡文旅 · svip-s
+pfizer.com.hk|104.18.34.128|LHR|中国香港辉瑞 · BestCF亚洲
+pages.dev|104.18.21.135|LHR|Pages · BestCF
+101yaoye.com|104.17.221.139|HKG|CF 官方域名 · cmliu
+batdongsan.com.vn|172.64.152.79|HKG|越南房产网 · BestCF亚洲
+www.affirm.com|172.66.0.33|LHR|Affirm · BestCF
+www.ox.ac.uk|104.20.34.13|HKG|牛津大学 · BestCF
+www.ntu.edu.sg|104.16.4.14|HKG|南洋理工 · BestCF
