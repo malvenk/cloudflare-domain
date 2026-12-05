@@ -22,6 +22,7 @@ citysuper.com.hk
 cloudflare-ech.com
 cloudflare-eth.com
 cloudflare.182682.xyz
+cloudflare.cfgo.cc
 cloudflare.dev
 cloudflare.net
 cloudflare.seeck.cn

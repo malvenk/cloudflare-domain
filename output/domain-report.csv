@@ -23,6 +23,7 @@ citysuper.com.hk,1,https://bestcf.tools12345.com/domain/Domain-Asia.txt
 cloudflare-ech.com,1,https://bestcf.tools12345.com/domain/all.txt
 cloudflare-eth.com,1,https://bestcf.tools12345.com/domain/all.txt
 cloudflare.182682.xyz,2,https://bestcf.tools12345.com/domain/all.txt|https://bestcf.tools12345.com/domain/mini.txt
+cloudflare.cfgo.cc,1,manual:extra-domains.txt
 cloudflare.dev,1,https://bestcf.tools12345.com/domain/all.txt
 cloudflare.net,1,https://bestcf.tools12345.com/domain/all.txt
 cloudflare.seeck.cn,1,https://bestcf.tools12345.com/domain/senflare/all.txt
@@ -58,8 +59,8 @@ guardian.com.vn,1,https://bestcf.tools12345.com/domain/Domain-Asia.txt
 gur.gov.ua,1,https://raw.githubusercontent.com/svip-s/cloudflare_ip/main/domain.txt
 homecare.stryker.com,1,https://bestcf.tools12345.com/domain/all.txt
 hongkongairport.com,1,https://bestcf.tools12345.com/domain/Domain-Asia.txt
-icook.hk,1,https://raw.githubusercontent.com/svip-s/cloudflare_ip/main/domain.txt
-icook.tw,1,https://raw.githubusercontent.com/svip-s/cloudflare_ip/main/domain.txt
+icook.hk,2,https://raw.githubusercontent.com/svip-s/cloudflare_ip/main/domain.txt|manual:extra-domains.txt
+icook.tw,2,https://raw.githubusercontent.com/svip-s/cloudflare_ip/main/domain.txt|manual:extra-domains.txt
 investor.apple.com,1,https://bestcf.tools12345.com/domain/all.txt
 ip.sb,1,https://raw.githubusercontent.com/svip-s/cloudflare_ip/main/domain.txt
 ir.yuntongxun.com,1,https://bestcf.tools12345.com/domain/Domain-Asia.txt
@@ -130,7 +131,7 @@ www.broadcom.com,1,https://bestcf.tools12345.com/domain/all.txt
 www.bumrungrad.com,1,https://bestcf.tools12345.com/domain/Domain-Asia.txt
 www.buy123.com.tw,1,https://bestcf.tools12345.com/domain/Domain-Asia.txt
 www.caritas.org.hk,1,https://bestcf.tools12345.com/domain/Domain-Asia.txt
-www.csgo.com,1,https://raw.githubusercontent.com/svip-s/cloudflare_ip/main/domain.txt
+www.csgo.com,2,https://raw.githubusercontent.com/svip-s/cloudflare_ip/main/domain.txt|manual:extra-domains.txt
 www.dbs.com,1,https://bestcf.tools12345.com/domain/Domain-Asia.txt
 www.decathlon.com,2,https://bestcf.tools12345.com/domain/all.txt|https://bestcf.tools12345.com/domain/mini.txt
 www.digitalocean.com,1,https://raw.githubusercontent.com/svip-s/cloudflare_ip/main/domain.txt

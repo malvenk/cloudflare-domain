@@ -6,6 +6,8 @@ cookiebot.com
 ct.877774.xyz
 cu.877774.xyz
 deepin.org
+icook.hk
+icook.tw
 jobsdb.com
 polestar.com
 saas.sin.fan
@@ -14,6 +16,7 @@ skk.moe
 store.ubi.com
 www.allianz.com
 www.asda.com
+www.csgo.com
 www.decathlon.com
 www.shopify.com
 www.transunion.hk
