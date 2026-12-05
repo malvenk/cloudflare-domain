@@ -6,3 +6,10 @@ https://bestcf.tools12345.com/domain/ygkkk/all.txt,13,ok
 https://bestcf.tools12345.com/domain/qms/all.txt,7,ok
 https://bestcf.tools12345.com/domain/senflare/all.txt,4,ok
 https://raw.githubusercontent.com/svip-s/cloudflare_ip/main/domain.txt,36,ok
+https://raw.githubusercontent.com/cdngogo/CFIP/refs/heads/main/domain.txt,0,fail: HTTP Error 404: Not Found
+https://raw.githubusercontent.com/cmliu/WorkerVless2sub/main/addressesapi.txt,0,ok
+https://raw.githubusercontent.com/cmliu/WorkerVless2sub/main/addressesipv6api.txt,0,ok
+https://raw.githubusercontent.com/cmliu/WorkerVless2sub/main/addressescsv.csv,0,ok
+https://raw.githubusercontent.com/fireinrain/WorkerVless2sub/main/cf-spdt-address-api.txt,0,ok
+https://raw.githubusercontent.com/fireinrain/WorkerVless2sub/main/cf-spdt-address.csv,0,ok
+https://addressesapi.090227.xyz/CloudFlareYes,0,ok
