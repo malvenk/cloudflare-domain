@@ -9,3 +9,4 @@ https://bestcf.tools12345.com/domain/ygkkk/all.txt
 https://bestcf.tools12345.com/domain/qms/all.txt
 https://bestcf.tools12345.com/domain/senflare/all.txt
 https://raw.githubusercontent.com/svip-s/cloudflare_ip/main/domain.txt
+https://raw.githubusercontent.com/YiMing918/ym-cfip/refs/heads/main/data/domains.txt
