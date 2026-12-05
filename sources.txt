@@ -9,24 +9,3 @@ https://bestcf.tools12345.com/domain/ygkkk/all.txt
 https://bestcf.tools12345.com/domain/qms/all.txt
 https://bestcf.tools12345.com/domain/senflare/all.txt
 https://raw.githubusercontent.com/svip-s/cloudflare_ip/main/domain.txt
-
-# ===== 新增：cdngogo/CFIP 優選域名（README 公布的訂閱地址）=====
-https://raw.githubusercontent.com/cdngogo/CFIP/refs/heads/main/domain.txt
-
-# ===== 新增：cmliu/WorkerVless2sub 的 addressesapi（README 範例）=====
-# 以 IP 為主，混有少量域名；腳本會自動忽略純 IP
-https://raw.githubusercontent.com/cmliu/WorkerVless2sub/main/addressesapi.txt
-https://raw.githubusercontent.com/cmliu/WorkerVless2sub/main/addressesipv6api.txt
-https://raw.githubusercontent.com/cmliu/WorkerVless2sub/main/addressescsv.csv
-
-# ===== 新增：fireinrain/WorkerVless2sub 測速結果（README 範例）=====
-https://raw.githubusercontent.com/fireinrain/WorkerVless2sub/main/cf-spdt-address-api.txt
-https://raw.githubusercontent.com/fireinrain/WorkerVless2sub/main/cf-spdt-address.csv
-
-# ===== 新增：CloudFlareYes 優選 API（README 範例）=====
-https://addressesapi.090227.xyz/CloudFlareYes
-
-# ===== 可選：下面來源的檔案路徑未經確認，取消註解前請先到倉庫確認 =====
-# https://raw.githubusercontent.com/free-nodes/bestcf/main/domain.txt
-# https://raw.githubusercontent.com/snakexgc/AutoCDNLink/main/domaindx.txt
-# https://raw.githubusercontent.com/snakexgc/AutoCDNLink/main/domainyd.txt
