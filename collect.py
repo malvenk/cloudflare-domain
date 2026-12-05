@@ -33,6 +33,11 @@ def main():
     sources = [l.strip() for l in Path("sources.txt").read_text().splitlines()
                if l.strip() and not l.startswith("#")]
     domain_src, stats = {}, []
+    # 手動維護的域名
+    extra = Path("extra-domains.txt")
+    if extra.exists():
+        for d in parse(extra.read_text()):
+            domain_src.setdefault(d, set()).add("manual:extra-domains.txt")
     for url in sources:
         try:
             ds = parse(fetch(url))
