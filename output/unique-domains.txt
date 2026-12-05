@@ -1,3 +1,4 @@
+101yaoye.com
 104.com.tw
 52pojie.org
 70mai.store
@@ -9,6 +10,7 @@ batdongsan.com.vn
 bestcf.030101.xyz
 bluehost.com
 camperandnicholsons.com
+cdn.7zz.cn
 cdn.jsdelivr.net
 cdnjs.com
 cf.090227.xyz
@@ -44,6 +46,7 @@ decathlon.qa
 deepin.org
 diesel.co.jp
 digitalocean.com
+dongbanghong.com
 doosan.com
 drivewealth.com
 edion.co.jp
@@ -58,6 +61,7 @@ guardian.com.vn
 gur.gov.ua
 homecare.stryker.com
 hongkongairport.com
+hzytjy.cn
 icook.hk
 icook.tw
 investor.apple.com
@@ -172,6 +176,7 @@ www.samsungbiologics.com
 www.shopify.com
 www.speedtest.net
 www.stheadline.com
+www.temu.com
 www.toysrus.co.th
 www.tpg.com
 www.transunion.hk
