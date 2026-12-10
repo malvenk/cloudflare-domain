@@ -1,3 +1,5 @@
+01-cctv.com
+01-qq.com
 101yaoye.com
 104.com.tw
 16k.club
@@ -145,6 +147,7 @@ c-power.com.cn
 camperandnicholsons.com
 capitaltop.org
 carpt.net
+cdn.091224.xyz
 cdn.204910.best
 cdn.2x.nz
 cdn.555586.xyz
@@ -171,6 +174,7 @@ cf-ip-site.vov.moe
 cf.090227.xyz
 cf.0sm.com
 cf.1o.ee
+cf.254301.xyz
 cf.3666888.xyz
 cf.468123.xyz
 cf.777791.xyz
@@ -184,6 +188,7 @@ cf.qq.ms
 cf.tencentapp.cn
 cf.vvhan.com
 cf.xreak.top
+cf.xycf.asia
 cf.yj250.bond
 cf2.996616.xyz
 cfip-ct.stoeaves.us.ci
@@ -204,6 +209,7 @@ cloudflare-ip.mofashi.ltd
 cloudflare.182682.xyz
 cloudflare.cfgo.cc
 cloudflare.dev
+cloudflare.idc.rocks
 cloudflare.net
 cloudflare.seeck.cn
 cloudflare.tv
@@ -212,6 +218,7 @@ cm.090227.xyz
 cm.cloudflare.byoip.top
 cm.edu.kg
 cmcc.877774.xyz
+cmcc.cc.cd
 cmcc.cloudflare.seeck.cn
 cn.vuejs.org
 cnllm.com
@@ -247,11 +254,13 @@ cucc.cloudflare.seeck.cn
 cyberark.com
 cyberport.com.hk
 cybersource.com
+d.lma.de5.net
 dango.co
 dash.domain.digitalplat.org
 dataimpulse.com
 db-ip.com
 dbn.ircf.space
+de.102198.xyz
 debot.ai
 decathlon.qa
 deepin.org
@@ -300,6 +309,7 @@ envato.com
 esm.run
 eu-1-id5-sync.com
 eur.877774.xyz
+ex.warspite.dpdns.org
 example.com
 exitlag.net
 exteragram.app
@@ -680,6 +690,7 @@ traodoisub.com
 trustvox.com.br
 trustwave.com
 trustx.org
+tt.78607323.xyz
 turo.com
 twstats.com
 ubuntu.com.cn
@@ -719,6 +730,7 @@ worldvectorlogo.com
 wppaunz.com
 wsrv.nl
 www.090902.xyz
+www.4429.com.cn
 www.4chan.org
 www.5199dy.com
 www.5h.com
@@ -876,6 +888,7 @@ www.whoer.net
 www.wilshire.com
 www.wto.org
 www.wuduanyun.com
+www.xflash.vip
 www.xiaoshuofen.com
 www.yata.hk
 www.zendesk.com
@@ -883,6 +896,7 @@ www2.rarbggo.to
 xgroovy.com
 xhamster1.desi
 xiaoqi.de
+xn--b6gac.eu.org
 xslist.org
 xxxviijmp.com
 yd.zhuqq.qzz.io
@@ -905,9 +919,11 @@ yong.880805.xyz
 yong.m123.org
 youappi.com
 ys2046.cv
+yxip.xxxxxxxx.tk
 zabbix.com
 zabc.net
 zbler.com
 zen-browser.app
+zmxf.qzz.io
 zoominfo.com
 ztl.ircf.space
