@@ -51,8 +51,10 @@ carpt.net
 cdn.204910.best
 cdn.2x.nz
 cdn.555586.xyz
+cdn.667891.xyz
 cdn.7zz.cn
 cdn.cnno.de
+cdn.ctn32.us.kg
 cdn.ddeed.de
 cdn.fiatnorm.us.kg
 cdn.jsdelivr.net
