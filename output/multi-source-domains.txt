@@ -180,7 +180,6 @@ grass.io
 griditapp.com
 guardian.com.vn
 guide.for.edu.sg
-gur.gov.ua
 hashi.sbs
 helium.computer
 help.kolet.com
@@ -241,7 +240,6 @@ linkvertise.com
 liziye.pages.dev
 ln.edu.hk
 locknlock.vn
-log.bpminecraft.com
 login.rockwellautomation.com
 lose.edu.eu.org
 lt.1930812.xyz
@@ -250,7 +248,6 @@ macked.app
 mail.murata.com
 mail.notion.com
 mail.zrf.me
-malaysia.com
 markmonitor.com
 mfa.gov.ua
 missav.ws
@@ -311,7 +308,6 @@ registry.yarnpkg.com
 resources.biginterview.com
 ringcentral.com
 rocketreach.co
-russia.com
 s.bookcdn.com
 s.ee
 saas.072159.xyz
@@ -389,7 +385,6 @@ worldvectorlogo.com
 wppaunz.com
 wsrv.nl
 www.090902.xyz
-www.4chan.org
 www.5199dy.com
 www.5h.com
 www.6i5.com
@@ -430,7 +425,6 @@ www.decathlon.com
 www.deepl.com
 www.dentoncounty.gov
 www.dg22.top
-www.digitalocean.com
 www.doiting.com
 www.donaldjtrump.com
 www.doordash.com
@@ -440,12 +434,8 @@ www.elysee.fr
 www.emerson.com
 www.epicgames.com
 www.galgamex.net
-www.gco.gov.qa
 www.giannidelprete.it
-www.glassdoor.com
 www.gov.il
-www.gov.se
-www.gov.ua
 www.government.is
 www.hongkongairport.com
 www.hthkh.com
@@ -484,7 +474,6 @@ www.nokair.com
 www.nomios.com
 www.npmjs.com
 www.ntu.edu.sg
-www.okcupid.com
 www.oopt.eu.cc
 www.ooredoo.qa
 www.owlgraphic.com
@@ -523,19 +512,15 @@ www.trumpgolf.com
 www.trumpinternationalrealty.com
 www.trumpstruth.org
 www.udacity.com
-www.udemy.com
 www.vastnovel.com
 www.ventusky.com
 www.vexere.com
 www.victoriassecretbeauty.co.th
 www.visa.cn
-www.visa.co.jp
-www.visa.com
 www.visa.com.au
 www.visa.com.hk
 www.visa.com.sg
 www.visa.com.tw
-www.visakorea.com
 www.vmware.com
 www.whatismyip.com
 www.whoer.net
