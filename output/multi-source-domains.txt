@@ -54,7 +54,6 @@ cdn.555586.xyz
 cdn.667891.xyz
 cdn.7zz.cn
 cdn.cnno.de
-cdn.ctn32.us.kg
 cdn.ddeed.de
 cdn.jsdelivr.net
 cdn.jwcmdr.top
